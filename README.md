@@ -1,73 +1,97 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="200" alt="Nest Logo" /></a>
-</p>
+# Rental Manager – Property & Tenant Management Backend API
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+[![TypeScript](https://shields.io)](https://typescriptlang.org)
+[![NestJS](https://shields.io)](https://nestjs.com)
+[![Node.js](https://shields.io)](https://nodejs.org)
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://coveralls.io/github/nestjs/nest?branch=master" target="_blank"><img src="https://coveralls.io/repos/github/nestjs/nest/badge.svg?branch=master#9" alt="Coverage" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+## Overview
 
-## Description
+**Rental Manager** is a server-side REST API built with **NestJS** and **TypeScript** to streamline property, lease, and tenant management workflows. It provides a modular, scalable backend foundation for tracking rental units, managing occupancy records, handling rent payments, and storing property-related documents or media uploads.
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+---
 
-## Installation
+## Key Features
 
-```bash
-$ npm install
+* **Property & Unit Management:** Create, update, and organize rental properties, individual units, and availability statuses.
+* **Tenant & Lease Tracking:** Manage tenant profiles, lease agreements, and occupancy lifecycles.
+* **Payment & Billing Records:** Track rent schedules, payment histories, and outstanding balances.
+* **File & Document Uploads:** Built-in support for uploading and storing property photos, lease documents, and receipts (`uploads/`).
+* **Modular NestJS Architecture:** Clean separation of concerns across controllers, services, DTOs, and validation pipes.
+
+---
+
+## Project Structure
+
+```text
+Rental-Manager/
+├── src/                  # Core NestJS modules, controllers, services, and entities
+├── test/                 # End-to-end (e2e) and unit test suites
+├── uploads/              # Local storage for uploaded property images and documents
+├── .env.development      # Development environment variables configuration
+├── .eslintrc.js          # ESLint code quality and style rules
+├── .prettierrc           # Prettier code formatting configuration
+├── nest-cli.json         # NestJS CLI configuration
+├── package.json          # Project dependencies and npm scripts
+├── tsconfig.json         # TypeScript compiler configuration
+└── tsconfig.build.json   # Production build TypeScript configuration
 ```
 
-## Running the app
+---
+
+## Getting Started
+
+### Prerequisites
+
+* **Node.js** (v18 or higher recommended)
+* **npm** (v9 or higher)
+* A running database instance (configured via `.env.development`)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd Rental-Manager
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Environment Configuration:**
+   Review and update `.env.development` (or create a `.env` file for production) with your database connection string, server port, and authentication secrets.
+
+### Running the Application
 
 ```bash
-# development
-$ npm run start
+# Standard start
+npm run start
 
-# watch mode
-$ npm run start:dev
+# Development mode with hot-reload (watch mode)
+npm run start:dev
 
-# production mode
-$ npm run start:prod
+# Build and run in production mode
+npm run build
+npm run start:prod
 ```
 
-## Test
+### Running Tests
 
 ```bash
-# unit tests
-$ npm run test
+# Run unit tests
+npm run test
 
-# e2e tests
-$ npm run test:e2e
+# Run end-to-end tests
+npm run test:e2e
 
-# test coverage
-$ npm run test:cov
+# Generate test coverage report
+npm run test:cov
 ```
 
-## Support
+---
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+## Author
 
-## Stay in touch
-
-- Author - [Kamil Myśliwiec](https://kamilmysliwiec.com)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
-
-## License
-
-Nest is [MIT licensed](LICENSE).
+**Wilfred Kisitu**  
+* **GitHub:** [@wilfred130](https://github.com/wilfred130)
